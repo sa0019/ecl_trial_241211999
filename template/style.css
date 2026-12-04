@@ -1,0 +1,106 @@
+/* 全体の余白と基本レイアウトの枠組み */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+  background-color: #111827;
+  color: #f9fafb;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  background-color: #1f2937;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+#game-title {
+  font-size: 1.25rem;
+}
+
+.status-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: bold;
+}
+
+button {
+  background-color: #3b82f6;
+  color: #ffffff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2563eb;
+}
+
+.stage-area {
+  position: relative;
+  display: inline-block;
+}
+
+#game-canvas {
+  display: block;
+  background-color: #0f172a;
+  border: 2px solid #374151;
+  border-radius: 8px;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  background-color: rgba(15, 23, 42, 0.85);
+  border-radius: 8px;
+}
+
+.overlay[hidden] {
+  display: none;
+}
+
+#gameover-text {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #f87171;
+}
+
+#gameover-text.clear {
+  color: #4ade80;
+}
+
+#final-score {
+  font-size: 1.15rem;
+}
+
+.help-area {
+  font-size: 0.9rem;
+  color: #9ca3af;
+  text-align: center;
+}

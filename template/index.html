@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ページタイトルとスタイルシートの読み込み -->
+  <title>2D Game Template</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hud">
+      <!-- タイトル・スコアや状態表示・リセット操作の配置領域 -->
+      <h1 id="game-title">ブロック崩し</h1>
+      <div class="status-area">
+        <span id="score-display">Score: 0</span>
+        <button id="reset-btn" type="button">Reset</button>
+      </div>
+    </header>
+
+    <section class="stage-area">
+      <!-- メインの2D描画キャンバスと終了時オーバーレイの配置領域 -->
+      <canvas id="game-canvas" width="480" height="640"></canvas>
+      <div id="gameover-overlay" class="overlay" hidden>
+        <p id="gameover-text">Game Over</p>
+        <p id="final-score"></p>
+        <button id="retry-btn" type="button">Retry</button>
+      </div>
+    </section>
+
+    <footer class="help-area">
+      <!-- 操作説明や補足メッセージの表示領域 -->
+      <p id="help-text"></p>
+    </footer>
+  </main>
+
+  <!-- ゲームロジックの読み込み -->
+  <script src="script.js"></script>
+</body>
+</html>
